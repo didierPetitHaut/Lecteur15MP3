@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/status"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Recherche des MP3…"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/nowPlaying"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:text="—"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/btnShuffle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="▶  Lecture aléatoire" />
+
+    <Button
+        android:id="@+id/btnNext"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="⏭  Titre suivant" />
+
+    <Button
+        android:id="@+id/btnFolder"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="📁  Choisir un répertoire" />
+
+    <Button
+        android:id="@+id/btnOnline"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🔎  Rechercher et écouter en ligne" />
+</LinearLayout>
